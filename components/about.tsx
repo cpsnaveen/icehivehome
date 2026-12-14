@@ -1,3 +1,6 @@
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
+
 const reasons = [
   { title: "Designed for your space", desc: "Every system begins with the property, layouts, routines and desired experience." },
   { title: "Integrated technology", desc: "Multiple systems operate through one coordinated app and set of controls." },
@@ -23,6 +26,13 @@ export default function About() {
               technology as an engineering discipline — not a catalogue of disconnected gadgets — so it delivers real
               peace of mind.
             </p>
+            <Link
+              href="/management"
+              className="group mt-8 inline-flex items-center gap-2 border-b border-navy/30 pb-1 text-sm font-semibold tracking-wide text-navy transition-colors hover:border-navy focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy"
+            >
+              Meet our leadership team
+              <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </Link>
           </div>
 
           <ul className="border-t border-ink/12">
