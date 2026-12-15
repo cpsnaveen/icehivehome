@@ -61,21 +61,28 @@ export default function LeaderProfile({ leader, reverse }: { leader: Leader; rev
             <h3 id={`${leader.id}-exp`} className="ih-eyebrow text-ink/60">
               Industry Experience
             </h3>
-            <ol className="mt-6 flex flex-col">
+            <ul className="mt-6 grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/10 sm:grid-cols-2">
               {leader.experience.map((e) => (
-                <li
-                  key={e.org}
-                  className="grid gap-2 border-t border-ink/10 py-6 md:grid-cols-[9rem_1fr] md:gap-8"
-                >
-                  <span className="font-display text-sm font-semibold tabular-nums text-navy/70">{e.period}</span>
-                  <div className="flex flex-col gap-1.5">
-                    <p className="font-display text-lg font-semibold text-navy">{e.role}</p>
-                    <p className="text-sm font-medium text-ink/60">{e.org}</p>
-                    <p className="mt-1 leading-relaxed text-ink/75 text-pretty">{e.detail}</p>
-                  </div>
+                <li key={e.field} className="flex flex-col gap-2 bg-paper p-6 sm:odd:last:col-span-2">
+                  <p className="font-display text-lg font-semibold text-navy">{e.field}</p>
+                  <p className="leading-relaxed text-ink/75 text-pretty">{e.detail}</p>
                 </li>
               ))}
-            </ol>
+            </ul>
+          </section>
+
+          <section aria-labelledby={`${leader.id}-contrib`}>
+            <h3 id={`${leader.id}-contrib`} className="ih-eyebrow text-ink/60">
+              Contribution to Ice Hive Home
+            </h3>
+            <ul className="mt-6 flex flex-col">
+              {leader.contribution.map((c) => (
+                <li key={c} className="flex gap-4 border-t border-ink/10 py-4 leading-relaxed text-ink/80">
+                  <span aria-hidden="true" className="mt-2.5 h-px w-5 shrink-0 bg-hive" />
+                  <span className="text-pretty">{c}</span>
+                </li>
+              ))}
+            </ul>
           </section>
 
           <section aria-labelledby={`${leader.id}-skills`}>

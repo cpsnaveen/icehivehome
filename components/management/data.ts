@@ -8,7 +8,8 @@ export type Leader = {
   linkedin?: string
   summary: string[]
   focus: string[]
-  experience: { org: string; role: string; period: string; detail: string }[]
+  experience: { field: string; detail: string }[]
+  contribution: string[]
   expertise: string[]
   education: { degree: string; school: string }[]
   languages: string[]
@@ -23,32 +24,32 @@ export const leaders: Leader[] = [
     imageAlt: "Paripoorani Radhakrishnan, CEO of Ice Hive Home, in a light grey suit in a marble lobby",
     imagePosition: "50% 6%",
     summary: [
-      "Paripoorani leads Ice Hive Home with a disciplined, systems-first approach to running a business. Her career has been built in the operational backbone of organisations across trading and healthcare in the UAE and India — procurement, inventory control, documentation and the cross-departmental communication that keeps complex teams moving in one direction.",
-      "As CEO she sets the company's direction and holds it to a simple standard: every project delivered on time, every record audit-ready, and every client relationship handled with care and discretion. Her fluency in ERP platforms and data reporting means decisions at Ice Hive are made on numbers, not guesswork.",
+      "Paripoorani leads Ice Hive Home with a disciplined, systems-first approach to running a business. Her background spans trading, healthcare and human resources across the UAE and India, giving her a working understanding of how procurement, operations and people come together to deliver for clients.",
+      "She sets the company's direction and holds it to a simple standard: every project delivered on time, every record audit-ready, and every client relationship handled with care and discretion.",
     ],
     focus: ["Company strategy & growth", "Procurement & supplier partnerships", "Client and stakeholder relations"],
     experience: [
       {
-        org: "Regal Traders, Dubai",
-        role: "Administrative Assistant & Operations Coordinator",
-        period: "2025 – 2026",
+        field: "Trading & Procurement",
         detail:
-          "Ran end-to-end indenting and procurement, acting as the central link between senior management, sales teams and external stakeholders while maintaining fully audit-ready records in SAP and Microsoft Dynamics.",
+          "End-to-end indenting, purchasing and inventory control in the Dubai trading sector, acting as the link between senior management, sales teams and suppliers, with records maintained in SAP and Microsoft Dynamics.",
       },
       {
-        org: "L.L.H Medical Center – Burjeel Holdings, Dubai",
-        role: "Customer Service Representative",
-        period: "2024",
+        field: "Healthcare Operations",
         detail:
-          "Managed front- and back-office operations in a high-volume medical centre, coordinating clinical and non-clinical teams for a diverse, multicultural patient base.",
+          "Front- and back-office operations in a high-volume medical centre within a leading UAE healthcare group, coordinating clinical and non-clinical teams for a diverse, multicultural clientele.",
       },
       {
-        org: "Rajiv Gandhi Co-operative Hospital & Palakkad Co-operative Hospital, India",
-        role: "HR & Operations Intern",
-        period: "2023",
+        field: "Human Resources",
         detail:
-          "Supported recruitment, onboarding and performance evaluation, and maintained regulatory-compliant records within hospital operations.",
+          "Recruitment, onboarding, performance evaluation and regulatory-compliant documentation within hospital environments in India.",
       },
+    ],
+    contribution: [
+      "Defines Ice Hive Home's growth strategy and the standards every project is measured against.",
+      "Builds and manages supplier and brand partnerships, securing reliable access to quality smart home technology.",
+      "Brings data-led decision making to the business through ERP systems and Power BI reporting.",
+      "Represents the company to clients and stakeholders, ensuring every engagement is handled professionally.",
     ],
     expertise: [
       "Procurement & indenting",
@@ -75,38 +76,37 @@ export const leaders: Leader[] = [
     imagePosition: "50% 20%",
     linkedin: "https://linkedin.com/in/vishwanathsampath",
     summary: [
-      "Vishwanath brings an engineer's precision and a consultant's eye for efficiency to Ice Hive's operations. With a Biomedical Engineering degree and an MBA in Hospital Management, he has spent his career redesigning how service organisations work — clinics, hospitals and home-healthcare providers across Dubai and India.",
-      "As COO he owns the operating model: the SOPs that govern every installation, the KPI dashboards that track delivery and quality, and the scheduling and compliance frameworks that let the team scale without losing consistency. His work has repeatedly delivered measurable gains — including a 20% reduction in scheduling conflicts with full regulatory compliance.",
+      "Vishwanath brings an engineer's precision and a consultant's eye for efficiency to Ice Hive's operations. Trained in Biomedical Engineering and Hospital Management, he has built his career redesigning how service organisations work — clinics, hospitals and home-healthcare providers across Dubai and India.",
+      "He owns the company's operating model, turning complex service delivery into clear, repeatable processes that scale without losing consistency or quality.",
     ],
     focus: ["Operating model & SOP design", "KPI frameworks & MIS reporting", "Quality, compliance & risk"],
     experience: [
       {
-        org: "Sidra Home Healthcare, Dubai",
-        role: "Operations Executive",
-        period: "2025 – Present",
+        field: "Healthcare Operations Management",
         detail:
-          "Optimised scheduling and onboarding workflows, cutting scheduling conflicts by 20% with 100% DHA compliance, and built the operational KPIs and MIS reports used by management.",
+          "Led clinic and home-healthcare operations in Dubai — SOP redesign, scheduling, onboarding and KPI dashboards — delivering a 20% reduction in scheduling conflicts with full DHA compliance.",
       },
       {
-        org: "Vida Clinics, Dubai",
-        role: "Operations & Marketing Manager",
-        period: "2025",
+        field: "Management Consulting",
         detail:
-          "Led end-to-end clinic operations — SOP redesign, KPI dashboards and marketing strategy — improving patient flow, revenue visibility and corporate tie-ups within three months.",
+          "Ran operational gap analyses and process-improvement programmes for healthcare facilities, strengthening compliance adherence and service efficiency for clients.",
       },
       {
-        org: "Medagg Health Care, Chennai",
-        role: "Healthcare Consultant",
-        period: "2024 – 2025",
+        field: "Marketing & Business Development",
         detail:
-          "Ran operational gap analyses and process-improvement programmes across client facilities, strengthening compliance adherence and service efficiency.",
+          "Shaped marketing strategy and corporate tie-ups for a Dubai clinic group, improving client flow and revenue visibility.",
       },
       {
-        org: "VIMS Hospital, Manipal Hospital & MGM Health Care, India",
-        role: "Management Trainee & Operations Intern",
-        period: "2022 – 2024",
-        detail: "Supported quality initiatives, OT operations, reporting and inpatient data forecasting.",
+        field: "Biomedical Engineering & Quality",
+        detail:
+          "Supported quality initiatives, operating theatre operations, reporting and data forecasting at major hospital groups in India.",
       },
+    ],
+    contribution: [
+      "Designs the SOPs that govern every Ice Hive installation, from site survey to handover.",
+      "Builds the KPI and reporting frameworks that track delivery timelines, quality and client satisfaction.",
+      "Applies his engineering background to technical planning, system integration and quality assurance.",
+      "Leads continuous improvement, compliance and risk management across all operations.",
     ],
     expertise: [
       "Operational excellence",
@@ -133,31 +133,37 @@ export const leaders: Leader[] = [
     imagePosition: "50% 30%",
     linkedin: "https://www.linkedin.com/in/sayana-rajendran-r",
     summary: [
-      "Sayana directs the day-to-day engine of Ice Hive Home. With more than four years in office operations, procurement and vendor coordination — most recently supporting facility management operations in the UAE — she ensures that the right materials, people and documentation are in place before every project begins.",
-      "She oversees purchasing, supplier negotiation, inventory and site coordination, translating the company's operating model into reliable execution on the ground. Clients experience her work as projects that simply run smoothly.",
+      "Sayana directs the day-to-day engine of Ice Hive Home. Her experience spans facility management, procurement, trading and office administration in the UAE and India, giving her a practical command of what it takes to run projects smoothly on the ground.",
+      "She ensures that the right materials, people and documentation are in place before every project begins — so clients experience installations that simply run on schedule.",
     ],
     focus: ["Procurement & vendor management", "Inventory & stock control", "Site and facility coordination"],
     experience: [
       {
-        org: "Marina Facility Management, UAE",
-        role: "Operations & Procurement Specialist",
-        period: "2025 – Present",
+        field: "Facility Management",
         detail:
-          "Procures materials, supplies and services; collects and compares quotations; processes purchase orders; and coordinates facility operations, inventory and record keeping.",
+          "Coordinated facility operations in the UAE, managing service schedules, inventory and record keeping for building and maintenance teams.",
       },
       {
-        org: "JSD Traders, Kerala",
-        role: "Office Administrator",
-        period: "2021 – 2024",
+        field: "Procurement & Purchasing",
         detail:
-          "Managed office operations, stock, daily schedules, data and customer service for a trading business over three years.",
+          "Sourced materials, supplies and services; compared quotations, negotiated with vendors and processed purchase orders to keep operations cost-effective.",
       },
       {
-        org: "Indo-Wind Energy & Malabar Cements, India",
-        role: "Management Projects",
-        period: "2017 – 2018",
-        detail: "Studied accounts and statutory compliance, and quality of work life across industrial workforces.",
+        field: "Trading & Office Administration",
+        detail:
+          "Ran office operations, stock control, scheduling, data management and customer service for a trading business in India.",
       },
+      {
+        field: "Industrial & Energy Sectors",
+        detail:
+          "Management projects in renewable energy and cement manufacturing covering accounts, statutory compliance and workforce wellbeing.",
+      },
+    ],
+    contribution: [
+      "Manages purchasing and vendor relationships, securing the right equipment at the right price.",
+      "Controls inventory and logistics so every project has its materials ready before work begins.",
+      "Coordinates site teams, schedules and documentation for smooth, on-time installations.",
+      "Acts as a dependable point of contact for clients throughout project delivery.",
     ],
     expertise: [
       "Procurement & purchasing",
