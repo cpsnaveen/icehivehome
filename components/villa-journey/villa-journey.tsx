@@ -143,7 +143,7 @@ export default function VillaJourney() {
             focusX={0.55}
             origin={exterior.zoomOrigin}
             scale={1.04 + hold(0) * 0.06 + exteriorPush * 0.75}
-            filter={cameraFilter(0, exteriorPush)}
+            filter={cameraFilter(1, exteriorPush)}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-navy-deep/90 via-navy-deep/40 to-transparent" style={{ opacity: exteriorCopy }} />
           <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-navy-deep/80 to-transparent" />

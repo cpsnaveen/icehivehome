@@ -12,6 +12,7 @@ const links = [
   { label: "Process", href: "/#process" },
   { label: "About", href: "/#about" },
   { label: "Founder", href: "/#founder" },
+  { label: "Management", href: "/management" },
   { label: "Contact", href: "/#contact" },
 ]
 
