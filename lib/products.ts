@@ -1,4 +1,17 @@
-export type CategoryId = "switches" | "power" | "panels" | "locks" | "cameras" | "curtains" | "sensors"
+import { catalogProducts } from "./catalog-products"
+
+export type CategoryId =
+  | "switches"
+  | "power"
+  | "panels"
+  | "gateways"
+  | "locks"
+  | "access"
+  | "cameras"
+  | "curtains"
+  | "blinds"
+  | "climate"
+  | "sensors"
 
 export type Category = {
   id: CategoryId
@@ -34,9 +47,19 @@ export const categories: Category[] = [
     blurb: "Wall-mounted touchscreens that put scenes, climate and every device in one place.",
   },
   {
+    id: "gateways",
+    name: "Hubs & Gateways",
+    blurb: "ZigBee and HomeKit gateways, repeaters and AI speakers.",
+  },
+  {
     id: "locks",
     name: "Smart Door Locks",
     blurb: "Keyless entry with face, fingerprint, PIN, card and app unlock, built for the front door.",
+  },
+  {
+    id: "access",
+    name: "Access Control & Garage",
+    blurb: "Keypad access panels and garage door controllers for gates, offices and driveways.",
   },
   {
     id: "cameras",
@@ -49,13 +72,23 @@ export const categories: Category[] = [
     blurb: "Quiet motorised tracks and tubular motors for curtains, rollers and blinds.",
   },
   {
+    id: "blinds",
+    name: "Roller Blind Motors",
+    blurb: "Wired and rechargeable tubular motors, remotes, tubes and brackets for every roller blind.",
+  },
+  {
+    id: "climate",
+    name: "Thermostats & Climate",
+    blurb: "Room thermostats and radiator valves for AC, fan coil, underfloor and boiler heating.",
+  },
+  {
     id: "sensors",
     name: "Sensors & Security",
     blurb: "Detection and alert devices that keep the home aware and protected.",
   },
 ]
 
-export const products: Product[] = [
+const coreProducts: Product[] = [
   {
     slug: "glass-switch-collection",
     name: "Wi-Fi Glass Touch Switch Series",
@@ -253,3 +286,5 @@ export const products: Product[] = [
     image: "/products/smart-siren.jpg",
   },
 ]
+
+export const products: Product[] = [...coreProducts, ...catalogProducts]
