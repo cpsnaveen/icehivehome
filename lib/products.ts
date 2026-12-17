@@ -48,8 +48,8 @@ export const categories: Category[] = [
   },
   {
     id: "gateways",
-    name: "Hubs, Gateways & Demo Kits",
-    blurb: "ZigBee and HomeKit gateways, repeaters, AI speakers and custom-branded demo suitcases.",
+    name: "Hubs & Gateways",
+    blurb: "ZigBee and HomeKit gateways, repeaters and AI speakers.",
   },
   {
     id: "locks",
