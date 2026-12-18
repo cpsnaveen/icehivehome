@@ -28,6 +28,7 @@ const columns = [
       { label: "support@icehivehome.com", href: "mailto:support@icehivehome.com" },
       { label: "WhatsApp", href: "https://wa.me/971525481550" },
       { label: "Al Nahda 2, Dubai, UAE" },
+      { label: "Mon–Sat, 11 AM – 8 PM" },
     ],
   },
 ]
