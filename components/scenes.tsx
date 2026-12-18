@@ -80,7 +80,7 @@ export default function Scenes() {
                       }`}
                     >
                       {s.group}
-                    </span>
+                    </span>{" "}
                     <span className="font-display text-lg font-semibold">{s.name}</span>
                   </span>
                 </button>

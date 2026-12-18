@@ -18,7 +18,7 @@ export default function Hero() {
           <h1 className="mt-7 font-display text-5xl font-bold leading-[0.98] tracking-tight text-balance md:text-7xl">
             <span className="ih-rise block" style={{ ["--d" as string]: 1 }}>
               The Connected Home.
-            </span>
+            </span>{" "}
             <span className="ih-rise block text-hive" style={{ ["--d" as string]: 2 }}>
               Designed Around You.
             </span>

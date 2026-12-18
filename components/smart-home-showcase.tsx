@@ -75,7 +75,7 @@ export function SmartHomeShowcase() {
           </h2>
           <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
             Tap any device on the right and watch it light up across the villa in real time — the
-            same way it responds to a tap in the IceHive app.
+            same way it responds to a tap in the Ice Hive App.
           </p>
         </div>
 
