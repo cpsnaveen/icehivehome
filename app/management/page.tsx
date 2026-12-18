@@ -54,7 +54,7 @@ export default function ManagementPage() {
                         style={{ objectPosition: l.imagePosition }}
                       />
                       <span className="flex flex-col">
-                        <span className="font-display font-semibold text-paper group-hover:text-hive">{l.name}</span>
+                        <span className="font-display font-semibold text-paper group-hover:text-hive">{l.name}</span>{" "}
                         <span className="text-sm text-paper/60">{l.role}</span>
                       </span>
                     </a>

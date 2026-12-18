@@ -27,6 +27,8 @@ const columns = [
       { label: "+971 52 548 1550", href: "tel:+971525481550" },
       { label: "support@icehivehome.com", href: "mailto:support@icehivehome.com" },
       { label: "WhatsApp", href: "https://wa.me/971525481550" },
+      { label: "Al Nahda 2, Dubai, UAE" },
+      { label: "Mon–Sat, 11 AM – 8 PM" },
     ],
   },
 ]
@@ -55,9 +57,13 @@ export default function Footer() {
               <ul className="mt-5 flex flex-col gap-3 text-sm">
                 {c.links.map((l) => (
                   <li key={l.label}>
-                    <a href={l.href} className="text-paper/80 transition-colors hover:text-hive">
-                      {l.label}
-                    </a>
+                    {"href" in l ? (
+                      <a href={l.href} className="text-paper/80 transition-colors hover:text-hive">
+                        {l.label}
+                      </a>
+                    ) : (
+                      <address className="not-italic text-paper/80">{l.label}</address>
+                    )}
                   </li>
                 ))}
               </ul>

@@ -82,12 +82,21 @@ export default function ContactForm() {
           </>
         )}
       </button>
+      <p className="-mt-1 text-sm leading-relaxed text-paper/70">
+        We&apos;ll call you within 24 hours to arrange a free site consultation.
+      </p>
       <p
         role="status"
         aria-live="polite"
-        className={state.status === "idle" ? "sr-only" : "flex items-start gap-2 text-sm leading-relaxed text-paper"}
+        className={
+          state.status === "idle"
+            ? "sr-only"
+            : state.status === "success"
+              ? "flex items-start gap-3 rounded-sm border border-hive bg-hive/15 px-4 py-4 text-sm font-medium leading-relaxed text-paper"
+              : "flex items-start gap-2 text-sm leading-relaxed text-paper"
+        }
       >
-        {state.status === "success" && <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-hive" aria-hidden="true" />}
+        {state.status === "success" && <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-hive" aria-hidden="true" />}
         {state.status === "error" ? (
           <span>
             {state.message}{" "}

@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin } from "lucide-react"
+import { Mail, Phone, MapPin, Clock } from "lucide-react"
 import ContactForm from "@/components/contact-form"
 
 export default function Contact() {
@@ -28,6 +28,10 @@ export default function Contact() {
                 <a href="mailto:support@icehivehome.com" className="font-medium transition-colors hover:text-navy">
                   support@icehivehome.com
                 </a>
+              </li>
+              <li className="flex items-center gap-4 border-b border-ink/12 py-5">
+                <Clock className="size-5 text-navy" aria-hidden="true" />
+                <span className="font-medium">Mon–Sat, 11 AM – 8 PM</span>
               </li>
               <li className="flex items-center gap-4 border-b border-ink/12 py-5">
                 <MapPin className="size-5 text-navy" />
